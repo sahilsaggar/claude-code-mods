@@ -1,0 +1,14 @@
+{
+  "name": "claude-code-mods",
+  "description": "Mods for Claude Code: changes to its interface, one folder each",
+  "owner": {
+    "name": "sahilsaggar"
+  },
+  "plugins": [
+    {
+      "name": "matrix-rain",
+      "source": "./matrix-rain",
+      "description": "Matrix digital rain behind the fullscreen terminal while Claude is working"
+    }
+  ]
+}

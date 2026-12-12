@@ -1,0 +1,7 @@
+{
+  "name": "matrix-rain",
+  "version": "0.1.0",
+  "description": "Matrix digital rain behind the fullscreen terminal while Claude is working",
+  "author": { "name": "sahilsaggar" },
+  "license": "MIT"
+}
